@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Portfolio | Daniel Rivera</title>
+  <link rel="icon" type="image/jpeg" href="./src/assets/light mode.jfif" />
+  <link rel="stylesheet" href="./css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css" />
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
+</head>
+
+<body>
+  <div class="app-container">
+    <div class="theme-toggle-wrapper">
+      <button id="theme-toggle" class="theme-toggle-btn" aria-label="Toggle theme">
+        <i id="sun-icon" class="fas fa-sun" style="display:none;"></i>
+        <i id="moon-icon" class="fas fa-moon"></i>
+      </button>
+    </div>
+
+    <div class="main-content">
+      <div class="grid-layout">
+
+        <!-- PROFILE -->
+        <div class="glass-card profile-card col-span-1-md col-span-1-lg row-span-2-lg">
+          <div class="profile-glow"></div>
+          <div class="profile-img-wrap">
+            <img src="./src/assets/light mode.jfif" alt="Daniel Rivera" class="profile-img profile-img-light">
+            <img src="./src/assets/dark mode.jfif" alt="Daniel Rivera" class="profile-img profile-img-dark">
+            <div class="status-badge">
+              <div class="status-dot"></div>
+              Available
+            </div>
+          </div>
+          <h1 class="profile-name">Daniel Rivera </h1>
+          <div class="profile-title"> Web Developer</div>
+          <div class="profile-location">
+            <i class="fas fa-map-marker-alt"></i> Quezon City, Philippines
+          </div>
+
+
+          <button id="open-contact" class="btn btn-primary">
+            <i class="fas fa-envelope"></i> Send Email
+          </button>
+
+          <div class="btn-grid">
+            <button id="open-resume" class="btn btn-outline">
+              <i class="fas fa-file-alt"></i> Resume
+            </button>
+            <a href="https://github.com/Dnielllll" target="_blank" class="btn btn-outline"
+              style="text-decoration:none; display:flex; align-items:center; justify-content:center;">
+              <i class="fab fa-github"></i> GitHub
+            </a>
+          </div>
+
+          <div class="socials-label">Socials</div>
+          <div class="socials-row">
+            <a href="https://www.facebook.com/profile.php?id=61590307991465" target="_blank" class="social-icon"><i
+                class="fab fa-facebook"></i></a>
+            <a href="https://www.linkedin.com/in/daniel-rivera-794220265?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+              target="_blank" class="social-icon"><i class="fab fa-linkedin"></i></a>
+            <a href="https://www.tiktok.com/@akiiidokii?_r=1&_t=ZS-97X66Tn2cyG" target="_blank" class="social-icon"><i
+                class="fab fa-tiktok"></i></a>
+          </div>
+
+          <div class="open-to">
+            <p>Open to Opportunities</p>
+            <p>Internships / Freelance</p>
+          </div>
+        </div>
+
+        <!-- STATS -->
+        <div class="glass-card col-span-1-md col-span-1-lg" style="justify-content:center;">
+          <div class="stat-row">
+            <div class="stat-icon" style="color:#0ea5e9;"><i class="fas fa-briefcase fa-lg"></i></div>
+            <div>
+              <div class="stat-number">3</div>
+              <div class="stat-label">Projects Completed</div>
+            </div>
+          </div>
+          <div class="divider"></div>
+          <div class="stat-row">
+            <div class="stat-icon" style="color:#a855f7;"><i class="fas fa-code fa-lg"></i></div>
+            <div>
+              <div class="stat-number">7</div>
+              <div class="stat-label">Technologies Stack</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- ABOUT -->
+        <div class="glass-card col-span-1-md col-span-2-lg">
+          <div class="card-header">
+            <div class="card-icon-wrap" style="color:#eab308;"><i class="fas fa-user"></i></div>
+            <h2 class="card-title">About Me</h2>
+          </div>
+          <p class="about-text">
+            Passionate 4th-year BSIT student specializing in building scalable web applications. Focused on modern web
+            development.
+          </p>
+          <div class="about-tags">
+            <div class="about-tag">Web Development</div>
+            <div class="about-tag">Frontend Development</div>
+            <div class="about-tag">Backend Development</div>
+          </div>
+        </div>
+
+        <!-- PROJECTS -->
+        <div class="glass-card col-span-2-md col-span-2-lg">
+          <div class="card-header" style="justify-content:space-between; width:100%;">
+            <div style="display:flex; align-items:center; gap:0.75rem;">
+              <div class="card-icon-wrap" style="color:#22c55e;"><i class="fas fa-folder"></i></div>
+              <h2 class="card-title">Recent Projects</h2>
+            </div>
+          </div>
+
+          <div class="project-list">
+            <!-- Project 1 -->
+            <a href="https://github.com/Dnielllll/Coffee-Ordering-System" target="_blank" class="project-item"
+              style="text-decoration:none; color:inherit;">
+              <div class="project-icon"><i class="fas fa-coffee"></i></div>
+              <div class="project-info">
+                <div class="project-title">Cafe Ordering System</div>
+                <div class="project-desc">PHP-based web cafe ordering system with secure checkout</div>
+                <div class="project-tags">
+                  <span class="p-tag">PHP</span><span class="p-tag">MySQL</span><span class="p-tag">JavaScript</span>
+                </div>
+              </div>
+              <div style="color:var(--muted-foreground);"><i class="fas fa-external-link-alt"></i></div>
+            </a>
+            <!-- Project 2 -->
+            <a href="https://github.com/Dnielllll/Faculty-Management-System" target="_blank" class="project-item"
+              style="text-decoration:none; color:inherit;">
+              <div class="project-icon" style="color:#f97316; background-color:rgba(249,115,22,0.1);"><i
+                  class="fas fa-users"></i></div>
+              <div class="project-info">
+                <div class="project-title">Faculty Management System</div>
+                <div class="project-desc">Web-based system with role-based access for educational institutions</div>
+                <div class="project-tags">
+                  <span class="p-tag">PHP</span><span class="p-tag">MySQL</span><span class="p-tag">Tailwind</span>
+                </div>
+              </div>
+              <div style="color:var(--muted-foreground);"><i class="fas fa-external-link-alt"></i></div>
+            </a>
+            <!-- Project 3 -->
+            <a href="#" target="_blank" class="project-item" style="text-decoration:none; color:inherit;">
+              <div class="project-icon" style="color:#a855f7; background-color:rgba(168,85,247,0.1);"><i
+                  class="fas fa-robot"></i></div>
+              <div class="project-info">
+                <div class="project-title">Minimalist Portfolio</div>
+                <div class="project-desc">Modern personal portfolio featuring an integrated AI Chatbot assistant</div>
+                <div class="project-tags">
+                  <span class="p-tag">HTML</span><span class="p-tag">CSS</span><span class="p-tag">JavaScript</span>
+                </div>
+              </div>
+              <div style="color:var(--muted-foreground);"><i class="fas fa-external-link-alt"></i></div>
+            </a>
+          </div>
+        </div>
+
+        <!-- BACKGROUND -->
+        <div class="col-span-2-md col-span-1-lg row-span-2-lg" style="display:flex; flex-direction:column;">
+          <div class="bg-section-title">Background</div>
+
+          <div class="bg-block">
+            <div class="bg-header">
+              <div class="bg-icon-wrap"><i class="fas fa-graduation-cap"></i></div>
+              <h2 class="bg-title">Education</h2>
+            </div>
+            <div class="timeline">
+              <div class="timeline-dot"></div>
+              <div class="timeline-title">BS Information Technology Major Information System</div>
+              <div class="timeline-subtitle">Bestlink College of the Philippines</div>
+              <div class="timeline-date-pill">(4th Year)</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TECH STACK -->
+        <div class="glass-card col-span-1-md col-span-3-lg">
+          <div class="card-header">
+            <div class="card-icon-wrap"><i class="fas fa-code"></i></div>
+            <h2 class="card-title">Tech Stack</h2>
+          </div>
+          <div class="tech-grid">
+            <div class="tech-item">
+              <i class="fab fa-js" style="color:#facc15; font-size:1.25rem;"></i>
+              <span class="tech-name">JavaScript</span>
+            </div>
+            <div class="tech-item">
+              <i class="fab fa-html5" style="color:#ea580c; font-size:1.25rem;"></i>
+              <span class="tech-name">HTML5</span>
+            </div>
+            <div class="tech-item">
+              <i class="fab fa-css3-alt" style="color:#3b82f6; font-size:1.25rem;"></i>
+              <span class="tech-name">CSS3</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-cplusplus-plain colored" style="font-size:1.25rem;"></i>
+              <span class="tech-name">C++</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-c-plain colored" style="font-size:1.25rem;"></i>
+              <span class="tech-name">C</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-php-plain colored" style="font-size:1.25rem;"></i>
+              <span class="tech-name">PHP</span>
+            </div>
+            <div class="tech-item">
+              <i class="devicon-mysql-plain colored" style="font-size:1.25rem;"></i>
+              <span class="tech-name">MySQL</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <footer>
+        <p>© 2026 All right reserve Daniel Rivera.</p>
+      </footer>
+    </div>
+  </div>
+
+  <!-- CONTACT MODAL -->
+  <div id="contact-modal" class="modal-overlay">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h3 class="modal-title"><i class="fas fa-paper-plane" style="color:var(--foreground);"></i> Get in Touch</h3>
+        <button class="close-btn close-modal"><i class="fas fa-times"></i></button>
+      </div>
+      <div
+        style="display:flex; justify-content:space-between; align-items:center; padding:0.75rem; border-radius:0.5rem; border:1px solid var(--border); margin-bottom:1.5rem; background:rgba(24,24,27,0.05);">
+        <span style="font-size:0.875rem; color:var(--muted-foreground);">rivera.danieljimenez30@gmail.com</span>
+        <button id="copy-email-btn" style="color:var(--foreground);"><i class="far fa-copy"></i></button>
+      </div>
+      <form id="contact-form">
+        <div class="form-group">
+          <label class="form-label">Your Name</label>
+          <input type="text" name="user_name" class="form-input" required placeholder="John Doe">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Your Email</label>
+          <input type="email" name="user_email" class="form-input" required placeholder="john@example.com">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Subject</label>
+          <input type="text" name="subject" class="form-input" required placeholder="Project Inquiry">
+        </div>
+        <div class="form-group">
+          <label class="form-label">Message</label>
+          <textarea name="message" class="form-input" required rows="4"
+            placeholder="Let's build something..."></textarea>
+        </div>
+        <button type="submit" id="submit-btn" class="btn btn-primary" style="margin-top:1rem;">
+          <i class="fas fa-paper-plane"></i> Send Message
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- RESUME MODAL -->
+  <div id="resume-modal" class="modal-overlay">
+    <div class="modal-content" style="max-width:48rem; height:85vh; display:flex; flex-direction:column; padding:0;">
+      <div class="modal-header" style="padding:1rem 1.5rem; margin-bottom:0; border-bottom:1px solid var(--border);">
+        <h3 class="modal-title"><i class="fas fa-file-alt"></i> Resume Preview</h3>
+        <div style="display:flex; gap:0.5rem;">
+          <a href="./src/assets/Resume.pdf" download="Daniel_Rivera_Resume.pdf" class="btn btn-outline"
+            style="height:2rem; font-size:0.875rem; padding:0 0.5rem;">
+            <i class="fas fa-download"></i> Download
+          </a>
+          <button class="close-btn close-modal"><i class="fas fa-times"></i></button>
+        </div>
+      </div>
+      <div style="flex:1; background:#f3f4f6; width:100%; height:100%;">
+        <iframe src="./src/assets/Resume.pdf" style="width:100%; height:100%; border:none;" title="Resume PDF"></iframe>
+      </div>
+    </div>
+  </div>
+
+  <!-- CHAT BOT -->
+  <button id="chatbot-toggle" class="chatbot-fab">
+    <i class="fas fa-comment-dots" id="chat-open-icon" style="font-size:1.25rem;"></i>
+    <span class="chatbot-fab-text" id="chat-text">Daniel's Assistant</span>
+    <i class="fas fa-times" id="chat-close-icon" style="display:none; font-size:1.25rem;"></i>
+  </button>
+
+  <div id="chatbot-window" class="chatbot-window">
+    <div class="chatbot-header">
+      <div style="display:flex; align-items:center; gap:0.75rem;">
+        <img src="./src/assets/light mode.jfif" alt="Daniel" class="chatbot-avatar">
+        <div>
+          <h3 style="font-weight:600; font-size:0.875rem;">Daniel's Assistant</h3>
+          <p style="font-size:0.75rem; color:var(--muted-foreground); display:flex; align-items:center; gap:0.25rem;">
+            <span class="status-dot-small"></span> Online
+          </p>
+        </div>
+      </div>
+      <button id="chatbot-close-btn" class="chatbot-close-icon"><i class="fas fa-times"></i></button>
+    </div>
+
+    <div id="chatbot-messages" class="chatbot-messages">
+      <!-- Default message -->
+      <div class="chat-msg bot-msg">
+        <div class="chat-msg-header">
+          <img src="./src/assets/light mode.jfif" alt="Daniel" class="chat-msg-avatar">
+          <span>Daniel</span>
+        </div>
+        <div class="chat-bubble">Hello. I’m Daniel's AI assistant. I can help with his portfolio, projects, skills,
+          experience, and other professional work-related questions.</div>
+      </div>
+    </div>
+
+    <div class="chatbot-input-area">
+      <input type="text" id="chatbot-input" placeholder="Ask about projects, skills..." class="chatbot-input" />
+      <button id="chatbot-send" class="chatbot-send-btn"><i class="fas fa-paper-plane"
+          style="font-size:0.875rem;"></i></button>
+    </div>
+  </div>
+
+  <script src="./js/app.js"></script>
+</body>
+
+</html>
